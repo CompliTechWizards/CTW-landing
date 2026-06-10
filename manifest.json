@@ -1,0 +1,14 @@
+{
+  "name": "CompliTech Wizards",
+  "short_name": "CTW",
+  "icons": [
+    {
+      "src": "images/brand/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#0d0d0d",
+  "background_color": "#0d0d0d",
+  "display": "standalone"
+}
